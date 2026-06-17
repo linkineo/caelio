@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Caelio — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0a84ff;
+      --rule: #e5e5ea;
+      --card: #f5f5f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1c1e;
+        --fg: #f5f5f7;
+        --muted: #98989d;
+        --accent: #0a84ff;
+        --rule: #2c2c2e;
+        --card: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 1.25rem; margin: 40px 0 8px; }
+    p, li { color: var(--fg); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin: 0 0 32px; }
+    .tldr {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .tldr strong { display: block; margin-bottom: 4px; }
+    ul { padding-left: 1.25em; }
+    li { margin: 6px 0; }
+    footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Caelio — Privacy Policy</h1>
+    <p class="updated">Effective date: 17 June 2026</p>
+
+    <p>
+      Caelio is a menu-bar app for macOS that displays the current readings of
+      your Ecowitt weather station, with an optional desktop widget. This policy
+      explains what data the app handles and what it does not. Caelio is an
+      independent project and is not affiliated with, endorsed by, or connected
+      to Ecowitt.
+    </p>
+
+    <div class="tldr">
+      <strong>In short</strong>
+      Caelio collects no personal data. The developer operates no servers and
+      receives nothing about you. Your Ecowitt credentials stay on your Mac and
+      are sent only to Ecowitt's own API to retrieve your weather data.
+    </div>
+
+    <h2>Information the app handles</h2>
+    <p>
+      To show your readings, you enter your Ecowitt <em>Application Key</em>,
+      <em>API Key</em>, and your station's <em>MAC address</em> in the app's
+      settings. These values, your unit and display preferences, and the most
+      recent weather readings are stored <strong>locally on your Mac</strong>
+      (in the app's shared container, so the widget can read them). They are
+      never transmitted to the developer.
+    </p>
+
+    <h2>How that information is used</h2>
+    <p>
+      Your credentials are used only to make requests, directly from your Mac,
+      to Ecowitt's official API (<code>api.ecowitt.net</code>) in order to fetch
+      the current readings of your own station. That communication is between
+      your device and Ecowitt; it is governed by Ecowitt's own privacy policy.
+      See <a href="https://www.ecowitt.net" rel="noopener">ecowitt.net</a>.
+    </p>
+
+    <h2>What Caelio does not do</h2>
+    <ul>
+      <li>No analytics, telemetry, or usage tracking.</li>
+      <li>No advertising and no third-party trackers.</li>
+      <li>No developer account, sign-in, or backend server.</li>
+      <li>No selling, renting, or sharing of your data with anyone.</li>
+      <li>No collection of location, contacts, or any personal information.</li>
+    </ul>
+
+    <h2>Data storage and deletion</h2>
+    <p>
+      Because everything Caelio stores is kept locally on your device, removing
+      the app deletes the data it stored. You can also clear your keys and
+      preferences at any time from the app's settings.
+    </p>
+
+    <h2>Children's privacy</h2>
+    <p>
+      Caelio is not directed at children and does not knowingly collect any
+      information from anyone, including children.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be posted on this page
+      with a new effective date.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy? Contact the developer, Patrick Wieder, at
+      <a href="mailto:p@2pat.fr">p@2pat.fr</a>.
+    </p>
+
+    <footer>
+      © 2026 Patrick Wieder. Caelio is an independent project, not affiliated
+      with Ecowitt.
+    </footer>
+  </main>
+</body>
+</html>
